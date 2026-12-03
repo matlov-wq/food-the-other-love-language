@@ -1,0 +1,81 @@
+{
+  "id": "marys-date-and-nut-bread",
+  "title": "Mary's Date and Nut Bread",
+  "story": "This is my great-grandmother Mary Winton's recipe, copied out in her own handwriting and signed \"M. Winton.\" My mom found the card. It's a dark, moist loaf made by soaking the dates in boiling water before the batter goes in.",
+  "category": "Breads",
+  "status": "draft",
+  "servings": "1 loaf (about 12 slices)",
+  "prepTime": "20 minutes (includes 15-minute soak)",
+  "cookTime": "1 hour",
+  "totalTime": "About 1 hour 20 minutes, plus cooling",
+  "ingredientGroups": [
+    {
+      "section": "Add-Ins",
+      "items": [
+        { "id": "nuts", "text": "¾ cup chopped nuts" },
+        { "id": "dates", "text": "¾ cup chopped dates" }
+      ]
+    },
+    {
+      "section": "Dry",
+      "items": [
+        { "id": "flour", "text": "1½ cups sifted all-purpose flour" },
+        { "id": "baking-soda", "text": "1½ tsp baking soda" },
+        { "id": "salt", "text": "½ tsp salt" }
+      ]
+    },
+    {
+      "section": "Wet",
+      "items": [
+        { "id": "shortening", "text": "¼ cup shortening" },
+        { "id": "boiling-water", "text": "¾ cup boiling water" },
+        { "id": "eggs", "text": "2 eggs" },
+        { "id": "vanilla", "text": "1 tsp vanilla" },
+        { "id": "sugar", "text": "1 cup sugar" }
+      ]
+    }
+  ],
+  "instructionGroups": [
+    {
+      "section": "Soak the Dates",
+      "steps": [
+        { "text": "Heat the oven to 350°F and grease a 9×5 loaf pan." },
+        { "text": "In a large bowl, combine the ¾ cup nuts, ¾ cup dates, 1½ tsp baking soda and ½ tsp salt." },
+        { "text": "Add the ¼ cup shortening and ¾ cup boiling water." },
+        { "text": "Let it stand for 15 minutes.", "donenessCue": "The shortening has melted and the dates are soft and darker.", "timerMinutes": 15 },
+        { "text": "Stir to blend." }
+      ]
+    },
+    {
+      "section": "Build the Batter",
+      "steps": [
+        { "text": "In a second bowl, beat the 2 eggs lightly, just until the yolks and whites are mixed." },
+        { "text": "Stir in the 1 tsp vanilla." },
+        { "text": "Stir in the 1 cup sugar." },
+        { "text": "Stir in the 1½ cups flour." },
+        { "text": "Add the egg mixture to the date mixture. Stir only until you can't see any dry flour. A few lumps are fine." }
+      ]
+    },
+    {
+      "section": "Bake",
+      "steps": [
+        { "text": "Pour the batter into the pan and spread it into an even layer." },
+        { "text": "Bake for about 1 hour.", "donenessCue": "The top is deep golden brown with a crack down the center, a toothpick in the center comes out clean or with a few moist crumbs, and the edges are pulling away from the pan.", "timerMinutes": 60 }
+      ]
+    },
+    {
+      "section": "Finish",
+      "steps": [
+        { "text": "Cool the loaf in the pan for 10 minutes, then turn it out onto a rack.", "timerMinutes": 10 },
+        { "text": "Let it cool completely before slicing. A warm loaf crumbles." }
+      ]
+    }
+  ],
+  "ifYouFeelLikeIt": [
+    "Use walnuts or pecans. Mary's card just says \"nuts.\"",
+    "Use softened butter in place of the shortening. The loaf will be a bit richer and less tender.",
+    "Toast slices and spread them with butter or cream cheese."
+  ],
+  "storage": "It slices more cleanly the next day. Wrap tightly and keep at room temperature for up to 4 days, or in the fridge for up to 1 week. To freeze, wrap whole or sliced for up to 3 months; thaw at room temperature, or toast slices straight from frozen.",
+  "tags": ["family-recipe", "mary-winton", "quick-bread", "dates", "loaf"]
+}
